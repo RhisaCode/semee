@@ -38,6 +38,20 @@ export interface Noticia {
 
 export const noticias: Noticia[] = [
   {
+    id: 'premios-sala-do-empreendedor-2026',
+    dia: '17', mes: 'DEZ', ano: '2026',
+    titulo: 'Benjamin Constant conquista reconhecimento estadual e nacional no empreendedorismo',
+    curto: 'Sala do Empreendedor conquista dois prêmios: atendimento e acesso ao crédito',
+    texto: 'Benjamin Constant conquistou duas premiações durante o Encontro Estadual de Agentes de Desenvolvimento do Amazonas, realizado em Manaus. Representado pela Secretaria Municipal de Empreendedorismo e Emprego, o município recebeu o Prêmio Nacional de Excelência em Atendimento 2026, no Nível Prata, e o Prêmio Destaque Estadual em Acesso ao Crédito AFEAM 2026. As duas conquistas reconhecem o trabalho da Sala do Empreendedor: a primeira, pela qualidade do serviço prestado a quem chega ao balcão; a segunda, pela facilitação do crédito para os empreendedores locais. O troféu entregue pelo Sebrae e pela AFEAM explica o critério na própria base: ele vai para as Salas do Empreendedor com maior volume de recursos da agência aplicados em 2026. Esse caminho até o crédito apareceu ao longo do ano em ações como o 1º Feirão de Crédito e o Festival de Oportunidades, que, em parceria com o Sebrae e a AFEAM, ofereceu financiamento a MEIs e autônomos que iam vender no XXXI Festival Folclórico Benjaminense. Os prêmios se somam ao 2º lugar nacional no eixo Gestão Inovadora do Prêmio Sebrae Prefeitura Empreendedora e evidenciam os avanços da gestão municipal no fortalecimento do empreendedorismo, com iniciativas voltadas à inovação, à ampliação de oportunidades e ao desenvolvimento da economia local.',
+    meta: 'SALA DO EMPREENDEDOR · SEBRAE · AFEAM · ENCONTRO ESTADUAL EM MANAUS',
+    badge: { label: 'Prêmio', cls: 'badge-yellow' },
+    imagem: {
+      src: '/noticias/premios-sala-empreendedor-2026.jpg',
+      alt: 'Card da Prefeitura de Benjamin Constant com duas fotos da equipe do município recebendo os troféus no palco do Encontro Estadual de Agentes de Desenvolvimento do Amazonas e, abaixo, o detalhe das duas peças: o Prêmio Destaque em Acesso ao Crédito 2026, do Sebrae e da AFEAM, e o Selo de Excelência em Atendimento 2026 da Sala do Empreendedor de Benjamin Constant, em forma de foguete',
+      thumb: '/noticias/premios-sala-empreendedor-2026-thumb.jpg',
+    },
+  },
+  {
     id: 'ii-forum-de-turismo',
     dia: '05', mes: 'NOV', ano: '2026',
     titulo: 'Prefeitura convida a população para o II Fórum de Turismo, no dia 11 de novembro',
